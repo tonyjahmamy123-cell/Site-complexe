@@ -1,0 +1,93 @@
+body{
+  background:#cad3f9;
+  font-family: Sans-Serif;
+  }
+
+img{
+  width: 125px;
+  height: 125px;
+  margin-top: 0px;
+  border-radius: 360px;
+  margin-left: 10px;
+  border: solid 2px white;
+}
+.profil
+{
+  background:#9daee1 ;
+  border-radius: 5px;
+  margin-top: 30px;
+  height: 150px;
+  box-shadow: 0 0 10px black;
+  border: solid 2px black;
+  
+  
+}
+.profil:hover{
+  scale: 1.05;
+  background: white;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 30px;
+  img{
+    border: solid 2px black;
+  }
+  box-shadow: 0 0 5px black;
+  }
+td{
+  font-size: 20px;
+  font-family: Georgia;
+  }
+.soratra{
+  margin-top: 20px;
+  padding:20px;
+  background:#9daee1 ;
+  border-radius: 5px;
+  box-shadow: 0 0 10px black;
+  font-family: Georgia;
+  border: solid 2px black;
+  filter: blur(0.5px);
+}
+.soratra:hover
+{
+  scale: 1.05;
+  background: white;
+  filter:none;
+  padding: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+  font-family: Georgia;
+  font-size: 15px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  font-weight:bold;
+  filter: none;
+  box-shadow: 0 0 4px black;
+}
+.txt{
+  margin-top: 20px;
+  padding:20px;
+  background:#9daee1 ;
+  border-radius: 5px;
+  box-shadow: 0 0 10px black;
+  font-family: Georgia;
+  border: solid 2px black;
+  filter: blur(0.5px);
+  
+}
+.txt:hover
+{
+  scale: 1.05;
+  background: white;
+  padding: 20px;
+  margin-right: 10px;
+  margin-left: 10px;
+  font-family: Georgia;
+  font-size: 15px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  font-weight:bold;
+  filter: none;
+  box-shadow: 0 0 4px black;
+  
+  }
+  

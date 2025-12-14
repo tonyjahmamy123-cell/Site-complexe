@@ -1,0 +1,65 @@
+body{
+  background:#a6bbea ;
+}
+.tony{
+  display: flex;
+}
+.tony h1{
+  margin-left: 110px;
+  font-size: 30px;
+ font-weight: bold;
+ font-family: Georgia;
+ color:#5986e8;
+}
+.tony button{
+  font-size: 40px;
+  background: #8da8e7;
+  border: solid 1px black;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+}
+.tony button:active {
+  background: white;
+}
+.jah1{
+  background:#8da8e7;
+  height: 450px;
+  width: 150px;
+  margin-top: 30px;
+  border-radius: 10px;
+  margin-left: -2px;
+  border: solid 1px black;
+  box-shadow: 0 0 10px black;
+}
+.jah1:hover{
+  scale: 1.1;
+  margin-left: 5px;
+  margin-top: 50px;
+}
+.jah1 button{
+  background: transparent;
+  font-weight: bold;
+  font-size: 30px;
+  border: none;
+  margin-top:70px;
+  color: black;
+  color: black;
+  margin-left: 15px;
+  background:#a6bbea;
+  border: solid 1px black;
+  border-radius: 10px;
+  box-shadow: 0 0 5px black;
+  
+}
+.jah1 button:active{
+  background: white;
+  color: black;
+  scale: 1.1;
+  border: solid 1px black;
+  border-radius: 10px;
+}
+.sml{
+  margin-top: 120px;
+  margin-left: 100px;
+  font-size: 2px;
+}
